@@ -1,6 +1,5 @@
 package de.canberk.spring_boot_demo_service.service;
 
-import de.canberk.spring_boot_demo_service.domain.Greeting;
 import org.springframework.boot.test.context.TestComponent;
 import org.springframework.context.annotation.Primary;
 
